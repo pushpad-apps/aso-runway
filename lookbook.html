@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lookbook — Aso Runway, Season 2026</title>
+<meta name="description" content="The Season 2026 lookbook: one look at a time, with every piece beside it, priced in naira and made to measure.">
+<meta property="og:title" content="Lookbook — Aso Runway">
+<meta property="og:description" content="One look at a time, with every piece beside it, priced in naira.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="lookbook">
+<a class="skip" href="#shelf">Skip to the pieces</a>
+<header class="bar">
+  <nav class="left" aria-label="Main">
+    <a href="index.html">Runway</a>
+    <a href="lookbook.html" aria-current="page">Lookbook</a>
+  </nav>
+  <a class="wordmark" href="index.html">ASO RUNWAY<small>LAGOS</small></a>
+  <div class="right">
+    <a class="bag-link" href="bag.html">Cart <span class="bag-count" aria-label="pieces in your cart">0</span></a>
+  </div>
+</header>
+
+<main class="book" id="main">
+  <section class="book-stage" id="book-stage" aria-label="The look in front">
+    <div class="stage-head">
+      <h1>Season 2026</h1>
+      <p>Four sample looks, worn one at a time. Scroll, swipe or use the arrows.</p>
+    </div>
+    <div class="book-meta" aria-live="polite">
+      <span class="n" id="book-n">01</span>
+      <div>
+        <h2 id="book-title"></h2>
+        <p id="book-sub"></p>
+      </div>
+    </div>
+    <div class="book-steps">
+      <button class="icon-btn" type="button" id="book-prev" aria-label="Previous look"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+      <button class="icon-btn" type="button" id="book-next" aria-label="Next look"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+    </div>
+  </section>
+  <aside class="shelf" id="shelf" aria-label="Pieces in this look">
+    <div class="shelf-head"><p class="eyebrow">In this look</p><span class="eyebrow" id="shelf-count"></span></div>
+    <div class="shelf-list" id="shelf-list"></div>
+  </aside>
+</main>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

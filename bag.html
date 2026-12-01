@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart — Aso Runway</title>
+<meta name="description" content="Your pieces, your measurements and delivery, with the total in naira before you pay by card on Paystack.">
+<meta property="og:title" content="Your cart — Aso Runway">
+<meta property="og:description" content="Your pieces, your measurements and delivery, with the total in naira.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="bag">
+<a class="skip" href="#main">Skip to your cart</a>
+<header class="bar">
+  <nav class="left" aria-label="Main">
+    <a href="index.html">Runway</a>
+    <a href="lookbook.html">Lookbook</a>
+  </nav>
+  <a class="wordmark" href="index.html">ASO RUNWAY<small>LAGOS</small></a>
+  <div class="right">
+    <a class="bag-link" href="bag.html" aria-current="page">Cart <span class="bag-count" aria-label="pieces in your cart">0</span></a>
+  </div>
+</header>
+
+<main class="page" id="main">
+  <p class="eyebrow">Your cart · <span id="bag-title-count">0 pieces</span></p>
+  <h1>Your cart</h1>
+
+  <div class="empty" id="bag-empty" hidden>
+    <h2>Your cart is empty</h2>
+    <p>Open any look on the runway and add the pieces you want.</p>
+    <a class="btn" href="index.html">Go to the runway</a>
+  </div>
+
+  <div class="bag-grid" id="bag-wrap" hidden>
+    <div>
+      <ul class="lines" id="lines"></ul>
+
+      <section class="measure" aria-labelledby="m-title">
+        <h2 id="m-title">Your measurements</h2>
+        <p>Every piece is cut to these in our Lekki studio. Measure over light clothing, tape snug but not tight. A fitting at the studio is free if you would rather come in.</p>
+        <form id="measure-form" novalidate>
+          <div class="fields">
+            <div class="field"><label for="m-height">Height</label><div class="unit" data-unit="cm"><input id="m-height" name="height" type="number" inputmode="numeric" min="140" max="210" required></div><p class="err" id="m-height-err"></p></div>
+            <div class="field"><label for="m-bust">Chest or bust</label><div class="unit" data-unit="cm"><input id="m-bust" name="bust" type="number" inputmode="numeric" min="70" max="160" required></div><p class="err" id="m-bust-err"></p></div>
+            <div class="field"><label for="m-waist">Waist</label><div class="unit" data-unit="cm"><input id="m-waist" name="waist" type="number" inputmode="numeric" min="55" max="150" required></div><p class="err" id="m-waist-err"></p></div>
+            <div class="field"><label for="m-hip">Hip</label><div class="unit" data-unit="cm"><input id="m-hip" name="hip" type="number" inputmode="numeric" min="70" max="170" required></div><p class="err" id="m-hip-err"></p></div>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <aside class="panel" aria-labelledby="sum-title">
+      <h2 id="sum-title">Summary</h2>
+      <div class="field" style="margin-bottom:20px">
+        <label for="delivery">Delivery</label>
+        <select id="delivery">
+          <option value="lagos">Lagos, 2 days after making · ₦5,000</option>
+          <option value="nigeria">Elsewhere in Nigeria, 4 days · ₦9,500</option>
+          <option value="studio">Collect from the Lekki studio · free</option>
+        </select>
+      </div>
+      <dl class="sum">
+        <dt>Pieces</dt><dd id="sub">₦0</dd>
+        <dt>Delivery</dt><dd id="del">₦0</dd>
+        <dt class="total">Total</dt><dd class="total" id="tot">₦0</dd>
+      </dl>
+      <button class="btn wide" type="button" id="pay">Pay ₦0</button>
+      <p class="pay-note">Paystack's own page opens to take your card. Making starts once payment clears; we send a fitting reminder on day 10.</p>
+    </aside>
+  </div>
+</main>
+<footer class="foot"><span>Aso Runway · Lekki, Lagos · an example store</span><span>Models and garments are AI-generated</span></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
